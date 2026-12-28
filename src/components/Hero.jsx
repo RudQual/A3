@@ -3,24 +3,24 @@ import { ArrowRight, LeafyGreen } from 'lucide-react';
 const Hero = () => {
   return (
     <section id="home" className="section animate-fade-in-up" style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', paddingTop: '80px' }}>
-      <div className="container" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
+      <div className="container two-columns" style={{ alignItems: 'center' }}>
         <div>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(12, 166, 120, 0.1)', color: 'var(--color-primary-dark)', padding: '0.5rem 1rem', borderRadius: '9999px', marginBottom: '2rem', fontWeight: '600' }}>
             <LeafyGreen size={20} />
             Protecting Our Planet
           </div>
-          <h1 style={{ fontSize: '4rem', marginBottom: '1.5rem', color: 'var(--color-dark)' }}>
+          <h1 style={{ fontSize: 'clamp(2.5rem, 9vw, 4rem)', marginBottom: '1.5rem', color: 'var(--color-dark)' }}>
             Together we can <br />
             <span style={{ color: 'var(--color-primary)', display: 'inline-block', transform: 'rotate(-2deg)' }}>Restore</span> the Earth
           </h1>
           <p style={{ fontSize: '1.25rem', color: '#475569', marginBottom: '2.5rem', maxWidth: '600px' }}>
             Join our global initiative to combat climate change, protect endangered species, and build a sustainable future for generations to come.
           </p>
-          <div style={{ display: 'flex', gap: '1rem' }}>
-            <a href="#services" className="btn btn-primary">
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
+            <a href="#/services" className="btn btn-primary">
               Discover Our Work <ArrowRight size={20} />
             </a>
-            <a href="#about" className="btn btn-outline">
+            <a href="#/about" className="btn btn-outline">
               Learn More
             </a>
           </div>

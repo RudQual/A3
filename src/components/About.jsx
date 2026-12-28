@@ -24,7 +24,7 @@ const About = () => {
       <div className="container">
         <h2 className="section-title animate-fade-in-up">About <span>EcoFuture</span></h2>
         
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '2rem' }}>
           {cards.map((card, index) => (
             <div key={index} className={`animate-fade-in-up delay-${(index + 1) * 100}`} style={{ padding: '2.5rem', background: 'var(--color-light)', borderRadius: '24px', transition: 'var(--transition)', border: '1px solid #e2e8f0', cursor: 'pointer' }} onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-10px)'; e.currentTarget.style.boxShadow = 'var(--shadow-md)'; e.currentTarget.style.borderColor = 'var(--color-primary)'; }} onMouseLeave={(e) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = 'none'; e.currentTarget.style.borderColor = '#e2e8f0'; }}>
               <div style={{ width: '64px', height: '64px', borderRadius: '16px', background: 'rgba(12, 166, 120, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>

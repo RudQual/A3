@@ -27,7 +27,7 @@ const Services = () => {
       <div className="container">
         <h2 className="section-title animate-fade-in-up">Our <span>Impact</span> Areas</h2>
         
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '2.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(350px, 100%), 1fr))', gap: '2.5rem' }}>
           {services.map((srv, index) => (
             <div key={index} className={`animate-fade-in-up delay-${(index + 1) * 100}`} style={{ borderRadius: '24px', overflow: 'hidden', background: 'white', boxShadow: 'var(--shadow-md)', position: 'relative', group: 'hover' }}>
               <div style={{ height: '200px', width: '100%', overflow: 'hidden' }}>
