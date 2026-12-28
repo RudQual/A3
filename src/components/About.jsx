@@ -1,4 +1,3 @@
-import React from 'react';
 import { Target, Users, Shield } from 'lucide-react';
 
 const About = () => {

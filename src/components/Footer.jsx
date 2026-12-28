@@ -1,4 +1,3 @@
-import React from 'react';
 import { Heart, Globe } from 'lucide-react';
 
 const Footer = () => {

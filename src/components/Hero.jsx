@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowRight, LeafyGreen } from 'lucide-react';
 
 const Hero = () => {

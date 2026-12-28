@@ -1,4 +1,3 @@
-import React from 'react';
 import { TreePine, Droplets, Wind } from 'lucide-react';
 
 const Services = () => {
