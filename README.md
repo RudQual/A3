@@ -1,16 +1,42 @@
-# React + Vite
+# EcoFuture
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A demo website for a fictional environmental charity, built with React and Vite.
 
-Currently, two official plugins are available:
+**[Open the site](https://rudqual.github.io/A3/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Four pages with client-side routing: home, about, services and contact
+- A contact form that checks its fields, shows errors next to them and reports whether the message was really sent
+- Works with a keyboard and a screen reader, on phones, and with reduced motion
+- A shared colour and spacing system in CSS variables
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The charity, its figures and its contact details are made up.
 
-## Expanding the ESLint configuration
+## Run it
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You need Node.js 22 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+| Command | What it does |
+|---|---|
+| `npm test` | Tests the form checks and sending |
+| `npm run lint` | Checks the code style |
+| `npm run build` | Makes the production build |
+| `npm run deploy` | Publishes the build to GitHub Pages |
+
+## Receiving messages
+
+GitHub Pages can't receive form data, so the form needs a service that accepts JSON, such as Formspree.
+Copy `.env.example` to `.env`, set `VITE_CONTACT_ENDPOINT`, then build and deploy.
+Without it, the form tells visitors that this is a demo and nothing was sent.
+
+## Built with
+
+React 19 · React Router · Vite · Lucide icons · plain CSS
+
+[steps/STEPS.md](steps/STEPS.md) describes how the site was built, step by step.
